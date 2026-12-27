@@ -395338,5 +395338,88 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2026-12-26",
+  "winner": "Clint Eastwood",
+  "title": "Clint_Eastwood",
+  "views": 258215,
+  "baseline": 13628,
+  "spike": 18.9,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American actor and filmmaker (1930–2026)",
+  "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, and three Cé",
+  "top5": [
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 258215,
+    "baseline": 13628,
+    "spike": 18.9,
+    "extra_views": 244587,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, and three Cé",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bel_Powley",
+    "name": "Bel Powley",
+    "views": 164862,
+    "baseline": 1975,
+    "spike": 83.5,
+    "extra_views": 162887,
+    "description": "British actress (born 1992)",
+    "extract": "Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. High (2007–2008).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png/330px-Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Arabella_Stanton",
+    "name": "Arabella Stanton",
+    "views": 137024,
+    "baseline": 7190,
+    "spike": 19.1,
+    "extra_views": 129834,
+    "description": "British actress (born 2014)",
+    "extract": "Arabella Stanton is a British actress best known for playing Hermione Granger in HBO's television series Harry Potter (2026–) and Matilda Wormwood in the West End's Matilda the Musical (2023–2024).",
+    "photo": "",
+    "photo_original": "",
+    "gdelt_mentions": 8
+   },
+   {
+    "title": "Zakk_Wylde",
+    "name": "Zakk Wylde",
+    "views": 123245,
+    "baseline": 1332,
+    "spike": 92.5,
+    "extra_views": 121913,
+    "description": "American rock musician (born 1967)",
+    "extract": "Zachary Phillip Wylde is an American musician. He is best known as the lead guitarist for Ozzy Osbourne and as the founder, lead guitarist, lead singer, songwriter and producer of the heavy metal band Black Label Society.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Zakk_Sabbath_%28Zakk_Wylde%29_-_Markthalle_Hamburg_2025_01_%28cropped%29.jpg/330px-Zakk_Sabbath_%28Zakk_Wylde%29_-_Markthalle_Hamburg_2025_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Zakk_Sabbath_%28Zakk_Wylde%29_-_Markthalle_Hamburg_2025_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Dominic_McLaughlin",
+    "name": "Dominic McLaughlin",
+    "views": 118825,
+    "baseline": 214,
+    "spike": 555.3,
+    "extra_views": 118611,
+    "description": "British actor",
+    "extract": "Dominic McLaughlin is a Scottish child actor. He is best known for playing the title role in the HBO television adaptation of Harry Potter. He had previously appeared in the film Grow (2025) and the CBBC television series Gifted (2025).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DominicMcLaughlin_Actor.jpg/330px-DominicMcLaughlin_Actor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DominicMcLaughlin_Actor.jpg/3840px-DominicMcLaughlin_Actor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gdelt_mentions": 7
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]
