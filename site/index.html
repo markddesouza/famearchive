@@ -227,8 +227,15 @@ document.addEventListener('click',function(e){if(!e.target.closest('.searchbox')
 <script>
 (function(){
  var el=document.getElementById('cd'); if(!el) return;
- function nextDrop(){var n=new Date(),d=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),14,30,0));
-  if(d<=n)d.setUTCDate(d.getUTCDate()+1); return d;}
+ function nextDrop(){var n=new Date();
+  // Next 01:00 America/Los_Angeles (DST-aware via Intl offset)
+  function laOffset(t){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}).formatToParts(t);
+   var o={};p.forEach(function(x){o[x.type]=+x.value;});
+   return Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute,o.second)-Math.floor(t/1000)*1000;}
+  var off=laOffset(n),la=new Date(n.getTime()+off);
+  var dropLA=Date.UTC(la.getUTCFullYear(),la.getUTCMonth(),la.getUTCDate(),1,0,0);
+  if(dropLA<=la.getTime())dropLA+=86400000;
+  return new Date(dropLA-off);}
  function tick(){var ms=nextDrop()-new Date(); if(ms<0)ms=0;
   var s=Math.floor(ms/1000),h=String(Math.floor(s/3600)).padStart(2,'0'),
   m=String(Math.floor(s%3600/60)).padStart(2,'0'),x=String(s%60).padStart(2,'0');
@@ -239,7 +246,7 @@ document.addEventListener('click',function(e){if(!e.target.closest('.searchbox')
  btn.addEventListener('click',function(){
   if(loaded){out.style.display=out.style.display==='none'?'block':'none';return;}
   loaded=true; out.textContent='Checking who is on track…';
-  var drop=nextDrop(),target=new Date(drop); target.setUTCDate(target.getUTCDate()-1);
+  var drop=nextDrop(),target=new Date(drop.getTime()-86400000);
   var skip=/^(Main_Page|Special:|Wikipedia:|Portal:|File:|Category:|Help:|Template:|Talk:|User:)/;
   var suffix=/(_filmography|_discography|_videography|_bibliography)$/;
   function fmt(d){return d.getUTCFullYear()+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+String(d.getUTCDate()).padStart(2,'0');}

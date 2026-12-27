@@ -207,20 +207,36 @@ def compute(d):
 
 
 def main():
-    d = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 \
-        else date.today() - timedelta(days=1)  # yesterday (runner is UTC)
     DATA.parent.mkdir(parents=True, exist_ok=True)
     days = json.loads(DATA.read_text()) if DATA.exists() else []
-    record = compute(d)
     existing = {x["date"]: x for x in days}
-    if d.isoformat() in existing:  # keep any hand-written why
-        for k in ("why", "why_source", "category", "sentiment"):
-            record[k] = existing[d.isoformat()].get(k, "") or record[k]
-    existing[d.isoformat()] = record
+    if len(sys.argv) > 1:
+        targets = [date.fromisoformat(sys.argv[1])]
+    else:
+        # Verdict drops 01:00 America/Los_Angeles for the day that just
+        # ended there (01:00 Dec 27 SF -> Dec 26). The cron fires 12:47
+        # SF, just before the drop; compute every missing day up to the
+        # target so a delayed/skipped run never leaves a gap.
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        now_sf = datetime.now(ZoneInfo("America/Los_Angeles"))
+        target = now_sf.date() - timedelta(days=1)
+        latest = max((date.fromisoformat(x) for x in existing), default=target)
+        targets, d = [], latest + timedelta(days=1)
+        while d <= target:
+            targets.append(d); d += timedelta(days=1)
+        if not targets:
+            targets = [target]  # already current; recompute is idempotent
+    for d in targets:
+        record = compute(d)
+        if d.isoformat() in existing:  # keep any hand-written why
+            for k in ("why", "why_source", "category", "sentiment"):
+                record[k] = existing[d.isoformat()].get(k, "") or record[k]
+        existing[d.isoformat()] = record
+        print(f"{record['date']}: {record['winner']} — {record['views']:,} views, "
+              f"{record['spike']}x usual")
     DATA.write_text(json.dumps(sorted(existing.values(), key=lambda x: x["date"]),
                                indent=1, ensure_ascii=False) + "\n")
-    print(f"{record['date']}: {record['winner']} — {record['views']:,} views, "
-          f"{record['spike']}x usual")
 
 
 if __name__ == "__main__":
