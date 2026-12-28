@@ -395421,5 +395421,87 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2026-12-27",
+  "winner": "Clint Eastwood",
+  "title": "Clint_Eastwood",
+  "views": 200954,
+  "baseline": 15112,
+  "spike": 13.3,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American actor and filmmaker (1930–2026)",
+  "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, and three Cé",
+  "top5": [
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 200954,
+    "baseline": 15112,
+    "spike": 13.3,
+    "extra_views": 185842,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, and three Cé",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bel_Powley",
+    "name": "Bel Powley",
+    "views": 138593,
+    "baseline": 2056,
+    "spike": 67.4,
+    "extra_views": 136537,
+    "description": "British actress (born 1992)",
+    "extract": "Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. High (2007–2008).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png/330px-Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bel_Powley_at_Golden_Globes_Red_Carpet_2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 2
+   },
+   {
+    "title": "Dominic_McLaughlin",
+    "name": "Dominic McLaughlin",
+    "views": 129529,
+    "baseline": 228,
+    "spike": 569.4,
+    "extra_views": 129301,
+    "description": "British actor",
+    "extract": "Dominic McLaughlin is a Scottish actor. He is recognised for portraying the title role in the HBO television adaptation of Harry Potter. He previously appeared in the film Grow (2025) and the CBBC television series, Gifted (2025).",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Beau_Greaves",
+    "name": "Beau Greaves",
+    "views": 125964,
+    "baseline": 3059,
+    "spike": 41.2,
+    "extra_views": 122905,
+    "description": "English darts player (born 2004)",
+    "extract": "Beau Greaves is an English professional darts player who competes in Professional Darts Corporation (PDC) events and previously competed in World Darts Federation (WDF) and British Darts Organisation (BDO) events. She is a three-time women's world champion, having won three consecutive WDF World Darts Championship titles. She is a three-time Women's World Matchplay champion and has won a record 61",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Beau_Greaves_in_2026.jpg/330px-Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Arabella_Stanton",
+    "name": "Arabella Stanton",
+    "views": 111374,
+    "baseline": 7243,
+    "spike": 15.4,
+    "extra_views": 104131,
+    "description": "British actress (born 2014)",
+    "extract": "Arabella Stanton is a British actress best known for playing Hermione Granger in HBO's television series Harry Potter (2026–) and Matilda Wormwood in the West End's Matilda the Musical (2023–2024).",
+    "photo": "",
+    "photo_original": ""
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]
