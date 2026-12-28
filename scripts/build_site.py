@@ -412,10 +412,30 @@ COUNTDOWN_JS = r"""
    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/'+fmt(d)+'?origin=*')
    .then(function(r){if(!r.ok)throw 0;return r.json();})
    .then(function(j){
-     var arts=j.items[0].articles.filter(function(a){return !skip.test(a.article)&&!suffix.test(a.article)&&a.article.indexOf(':')<0;});
+     var arts=j.items[0].articles.filter(function(a){return !skip.test(a.article)&&!suffix.test(a.article)&&a.article.indexOf(':')<0;}).slice(0,40);
      if(!arts.length)throw 0;
-     var a=arts[0],name=a.article.replace(/_/g,' ').replace(/ \(.*\)$/,'');
-     withBaseline(a,name);
+     var titles=arts.map(function(a){return a.article;}).join('|');
+     fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageprops&ppprop=wikibase_item&redirects=1&titles='+encodeURIComponent(titles))
+     .then(function(r){return r.json();})
+     .then(function(j2){
+       var idBy={},pages=(j2.query&&j2.query.pages)||{};
+       Object.keys(pages).forEach(function(k){var pg=pages[k];if(pg.pageprops&&pg.pageprops.wikibase_item)idBy[pg.title.replace(/ /g,'_')]=pg.pageprops.wikibase_item;});
+       var ids=Object.keys(idBy).map(function(t){return idBy[t];});
+       if(!ids.length)throw 0;
+       return fetch('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims&ids='+encodeURIComponent(ids.join('|')))
+       .then(function(r){return r.json();})
+       .then(function(j3){
+         var humans={};
+         Object.keys(j3.entities||{}).forEach(function(qid){
+           ((j3.entities[qid].claims||{}).P31||[]).forEach(function(c){
+             var v=c.mainsnak&&c.mainsnak.datavalue&&c.mainsnak.datavalue.value;
+             if(v&&v.id==='Q5')humans[qid]=1;});});
+         var a=null;
+         for(var i=0;i<arts.length;i++){if(humans[idBy[arts[i].article]]){a=arts[i];break;}}
+         if(!a)throw 0;
+         withBaseline(a,a.article.replace(/_/g,' ').replace(/ \(.*\)$/,''));
+       });
+     }).catch(function(){out.textContent='On-track check unavailable right now.';});
    }).catch(function(){
      if(tries>0){var prev=new Date(d);prev.setUTCDate(prev.getUTCDate()-1);attempt(prev,tries-1);}
      else out.textContent='On-track check unavailable right now.';
