@@ -283,6 +283,7 @@ def compute(d):
         "seed": False,
     }
     record["why"], record["why_source"] = find_why(record, d)
+    print(f"generated why: {record['why'] or '(blank)'}")
     record["category"], record["sentiment"] = classify(record)
     return record
 
