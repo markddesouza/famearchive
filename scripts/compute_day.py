@@ -192,10 +192,15 @@ def cf_ai_sentence(name, d, headlines):
     if not acct or not token or not headlines:
         return ""
     prompt = (
-        f"On {d.isoformat()}, Wikipedia views for {name} spiked. "
-        "Using ONLY these headlines, write ONE plain sentence explaining why "
-        "people were suddenly looking them up. Include the key event and its "
-        "date if given. No preamble, no speculation beyond the headlines. "
+        f"On {d.isoformat()}, {name} was the most looked-up person. "
+        "Using ONLY these headlines, write ONE plain sentence stating the "
+        "fact that caused it and the day it happened. State the fact "
+        "directly: never mention Wikipedia, views, spikes, searches, or "
+        "people looking them up. No preamble, no speculation beyond the "
+        "headlines. Style examples: 'Hawthorn AFL defender Jarman Impey, "
+        "31, went missing after a boat capsized on the Murray River on "
+        "December 28, and was confirmed dead the next day.' / 'Tributes "
+        "poured in after Clint Eastwood died on December 22 at age 96.' "
         "If the headlines do not explain it, reply exactly UNKNOWN.\n\n"
         + "\n".join(f"- {h['title']} ({h['pub']})" for h in headlines))
     for model in ("@cf/meta/llama-3.3-70b-instruct-fp8-fast",
