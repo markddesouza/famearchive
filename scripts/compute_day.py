@@ -175,6 +175,10 @@ def fetch_headlines(name, d):
                     link = (item.findtext("link") or "").strip()
                     pub = (item.findtext("pubDate") or "").strip()
                     if title and name.split()[-1].lower() in title.lower():
+                        # Unwrap Bing redirect to the real article URL.
+                        qs = urllib.parse.parse_qs(urllib.parse.urlparse(link).query)
+                        if qs.get("url"):
+                            link = qs["url"][0]
                         out.append({"title": title, "link": link, "pub": pub})
                     if len(out) >= 8:
                         break
