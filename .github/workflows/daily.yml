@@ -1,8 +1,7 @@
 name: Daily Fame Archive
 
 on:
-  schedule:
-    - cron: "47 8 * * *"  # 08:47 UTC = 12:47am America/Los_Angeles, verdict drops 1am SF
+  # Cloudflare Cron Trigger fires 08:47 UTC; site updates ~08:50 UTC, about 10 min before 1am SF
   workflow_dispatch: {}      # manual run button in the Actions tab
 
 permissions:
