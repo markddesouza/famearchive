@@ -26,6 +26,9 @@ jobs:
           python-version: "3.12"
       - name: Compute yesterday's most famous person
         run: python3 scripts/compute_day.py
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
       - name: Rebuild site
         run: python3 scripts/build_site.py
       - name: Commit data + site
