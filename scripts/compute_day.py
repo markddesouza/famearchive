@@ -16,7 +16,8 @@ Merges idempotently into data/days.json (keyed by date).
 Usage: python3 scripts/compute_day.py [YYYY-MM-DD]   (default: yesterday UTC)
 Stdlib only. Polite User-Agent, small request count, sleeps between batches.
 """
-import json, statistics, sys, time, urllib.parse, urllib.request
+import json, os, re, statistics, sys, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -154,6 +155,85 @@ def classify(record):
     return "Other", "unknown" if not record.get("why") else "mixed"
 
 
+def fetch_headlines(name, d):
+    """Dated headlines near the spike. Bing News RSS first (free, no key),
+    Google News RSS fallback; retries so blank is rare."""
+    feeds = [
+        "https://www.bing.com/news/search?q=" + urllib.parse.quote(f'"{name}"') + "&format=rss",
+        "https://news.google.com/rss/search?q=" + urllib.parse.quote(
+            f'"{name}" after:{d - timedelta(days=2)} before:{d + timedelta(days=2)}')
+        + "&hl=en-US&gl=US&ceid=US:en",
+    ]
+    for url in feeds:
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                root = ET.fromstring(urllib.request.urlopen(req, timeout=30).read())
+                out = []
+                for item in root.iter("item"):
+                    title = (item.findtext("title") or "").strip()
+                    link = (item.findtext("link") or "").strip()
+                    pub = (item.findtext("pubDate") or "").strip()
+                    if title and name.split()[-1].lower() in title.lower():
+                        out.append({"title": title, "link": link, "pub": pub})
+                    if len(out) >= 8:
+                        break
+                if out:
+                    return out
+            except Exception:
+                time.sleep(2)
+    return []
+
+
+def cf_ai_sentence(name, d, headlines):
+    """One sentence from headlines via Cloudflare Workers AI (free plan).
+    Returns '' on any failure; never a paid fallback."""
+    acct, token = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_AI_TOKEN")
+    if not acct or not token or not headlines:
+        return ""
+    prompt = (
+        f"On {d.isoformat()}, Wikipedia views for {name} spiked. "
+        "Using ONLY these headlines, write ONE plain sentence explaining why "
+        "people were suddenly looking them up. Include the key event and its "
+        "date if given. No preamble, no speculation beyond the headlines. "
+        "If the headlines do not explain it, reply exactly UNKNOWN.\n\n"
+        + "\n".join(f"- {h['title']} ({h['pub']})" for h in headlines))
+    for model in ("@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+                  "@cf/meta/llama-3.1-8b-instruct"):
+        try:
+            req = urllib.request.Request(
+                f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}",
+                data=json.dumps({"messages": [{"role": "user", "content": prompt}],
+                                 "max_tokens": 120}).encode(),
+                headers={"Authorization": f"Bearer {token}",
+                         "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                text = (json.load(r).get("result", {}).get("response") or "").strip()
+            if text and text.upper() != "UNKNOWN" and len(text) > 25:
+                return text.split("\n")[0].strip()
+        except Exception:
+            continue
+    return ""
+
+
+def find_why(record, d):
+    """Reason for the spike. Layered so blank is the last resort:
+    model sentence from headlines -> cleaned headline -> death rule."""
+    headlines = fetch_headlines(record["winner"], d)
+    if headlines:
+        sentence = cf_ai_sentence(record["winner"], d, headlines)
+        if sentence:
+            return sentence, headlines[0]["link"]
+        title = re.sub(r"\s+-\s+[^-]+$", "", headlines[0]["title"]).strip()
+        if len(title) > 25:
+            return title.rstrip(".") + ".", headlines[0]["link"]
+    desc = record.get("description", "")
+    if re.search(rf"[-–—]\s*{d.year}\)?$", desc.strip()):
+        return (f"{record['winner']} died in {d.year}, drawing tributes and "
+                f"renewed attention to their work.",
+                f"https://en.wikipedia.org/wiki/{record['title']}")
+    return "", ""
+
 def compute(d):
     articles = top_articles(d)
     humans = people_filter([a["article"] for a in articles])
@@ -193,7 +273,7 @@ def compute(d):
         "views": winner["views"],
         "baseline": winner["baseline"],
         "spike": winner["spike"],
-        "why": "",          # filled by hand / Instinct backfill; never invented here
+        "why": "",
         "why_source": "",
         "photo": winner.get("photo_original") or winner.get("photo", ""),
         "description": winner.get("description", ""),
@@ -202,6 +282,7 @@ def compute(d):
         "sources": ["wikipedia-pageviews"] + (["gdelt"] if "gdelt_mentions" in winner else []),
         "seed": False,
     }
+    record["why"], record["why_source"] = find_why(record, d)
     record["category"], record["sentiment"] = classify(record)
     return record
 
