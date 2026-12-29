@@ -227,11 +227,28 @@ def main():
             targets.append(d); d += timedelta(days=1)
         if not targets:
             targets = [target]  # already current; recompute is idempotent
+    overrides = {}
+    ov = ROOT / "data" / "why-overrides.json"
+    if ov.exists():
+        overrides = json.loads(ov.read_text())
+    for ds, ovr in overrides.items():  # backfill researched reasons
+        if ds in existing:
+            existing[ds].update(ovr)
     for d in targets:
         record = compute(d)
         if d.isoformat() in existing:  # keep any hand-written why
             for k in ("why", "why_source", "category", "sentiment"):
                 record[k] = existing[d.isoformat()].get(k, "") or record[k]
+        if not record.get("why"):
+            # Repeat winner within 7 days: carry the reason forward.
+            for back in range(1, 8):
+                prev = existing.get((d - timedelta(days=back)).isoformat())
+                if prev and prev.get("winner") == record["winner"] and prev.get("why"):
+                    for k in ("why", "why_source", "category", "sentiment"):
+                        record[k] = prev.get(k, "") or record[k]
+                    break
+        if d.isoformat() in overrides:  # researched reasons win
+            record.update(overrides[d.isoformat()])
         existing[d.isoformat()] = record
         print(f"{record['date']}: {record['winner']} — {record['views']:,} views, "
               f"{record['spike']}x usual")
