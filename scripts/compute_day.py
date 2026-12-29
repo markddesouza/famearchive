@@ -325,6 +325,7 @@ def main():
         existing[d.isoformat()] = record
         print(f"{record['date']}: {record['winner']} — {record['views']:,} views, "
               f"{record['spike']}x usual")
+        print(f"why: {record.get('why') or '(blank)'}")
     DATA.write_text(json.dumps(sorted(existing.values(), key=lambda x: x["date"]),
                                indent=1, ensure_ascii=False) + "\n")
 
