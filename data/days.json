@@ -395502,5 +395502,91 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2026-12-28",
+  "winner": "Jarman Impey",
+  "title": "Jarman_Impey",
+  "views": 146666,
+  "baseline": 20,
+  "spike": 7333.3,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Australian rules footballer (1995–2026)",
+  "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
+  "top5": [
+   {
+    "title": "Jarman_Impey",
+    "name": "Jarman Impey",
+    "views": 146666,
+    "baseline": 20,
+    "spike": 7333.3,
+    "extra_views": 146646,
+    "description": "Australian rules footballer (1995–2026)",
+    "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jarman_Impey_2018.3.jpg/330px-Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 12
+   },
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 158181,
+    "baseline": 15742,
+    "spike": 10.0,
+    "extra_views": 142439,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, and three Cé",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Miguel_Díaz-Canel",
+    "name": "Miguel Díaz-Canel",
+    "views": 136104,
+    "baseline": 2189,
+    "spike": 62.2,
+    "extra_views": 133915,
+    "description": "Leader of Cuba since 2021",
+    "extract": "Miguel Díaz-Canel Bermúdez is a Cuban politician and engineer who has served as the 8th first secretary of the Communist Party of Cuba and the leader of Cuba since 2021. In 2019 he became the 17th president of Cuba and was president of the Council of State from 2018 until 2019.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 1120
+   },
+   {
+    "title": "Fidel_Castro",
+    "name": "Fidel Castro",
+    "views": 121038,
+    "baseline": 5177,
+    "spike": 23.4,
+    "extra_views": 115861,
+    "description": "Leader of Cuba from 1959 to 2008",
+    "extract": "Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2011. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and b",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 1107
+   },
+   {
+    "title": "Marco_Rubio",
+    "name": "Marco Rubio",
+    "views": 116300,
+    "baseline": 10651,
+    "spike": 10.9,
+    "extra_views": 105649,
+    "description": "American politician and diplomat (born 1971)",
+    "extract": "Marco Antonio Rubio is an American politician, attorney, and diplomat serving as the 72nd United States secretary of state since 2025. He is also serving as the 30th United States national security advisor. A member of the Republican Party, Rubio represented Florida in the United States Senate from 2011 to 2025.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/3840px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gdelt_mentions": 1641
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "gdelt"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]
