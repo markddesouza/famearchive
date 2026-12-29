@@ -395526,8 +395526,7 @@
     "description": "Australian rules footballer (1995–2026)",
     "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jarman_Impey_2018.3.jpg/330px-Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "gdelt_mentions": 12
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "title": "Clint_Eastwood",
@@ -395560,7 +395559,7 @@
     "baseline": 5177,
     "spike": 23.4,
     "extra_views": 115861,
-    "description": "Leader of Cuba from 1959 to 2008",
+    "description": "Leader of Cuba from 1959 to 2011",
     "extract": "Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2011. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and b",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
@@ -395575,12 +395574,12 @@
     "description": "American politician and diplomat (born 1971)",
     "extract": "Marco Antonio Rubio is an American politician, attorney, and diplomat serving as the 72nd United States secretary of state since 2025. He is also serving as the 30th United States national security advisor. A member of the Republican Party, Rubio represented Florida in the United States Senate from 2011 to 2025.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/3840px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/3840px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gdelt_mentions": 1641
    }
   ],
   "sources": [
-   "wikipedia-pageviews",
-   "gdelt"
+   "wikipedia-pageviews"
   ],
   "seed": false,
   "category": "Death",
