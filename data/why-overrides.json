@@ -1,7 +1,38 @@
 {
- "2026-12-24": {"why": "Tributes from Steven Spielberg, Arnold Schwarzenegger, Viola Davis and others poured in after Clint Eastwood died on December 22 at age 96.", "why_source": "https://japannews.yomiuri.co.jp/news-services/ap/20261224-365571/", "category": "Death", "sentiment": "negative"},
- "2026-12-25": {"why": "Clint Eastwood's children Scott and Francesca shared their first personal tributes on Christmas Day, three days after his death on December 22 at age 96.", "why_source": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/25/clint-eastwoods-family-mourns-christmas-tributes/93379358007/", "category": "Death", "sentiment": "negative"},
- "2026-12-26": {"why": "Coverage of his children's Christmas tributes kept attention on Clint Eastwood, who died on December 22 at age 96.", "why_source": "https://www.tmz.com/2026/12/26/clint-eastwood-daughter-francesca-remembers-late-dad/", "category": "Death", "sentiment": "negative"},
- "2026-12-27": {"why": "Fans kept revisiting Clint Eastwood's films, with Unforgiven climbing the streaming charts, after his death on December 22 at age 96.", "why_source": "https://collider.com/clint-eastwood-unforgiven-streaming-success-prime-video-december-2026/", "category": "Death", "sentiment": "negative"},
- "2026-12-28": {"why": "Hawthorn AFL defender Jarman Impey, 31, went missing after a boat capsized on the Murray River on December 28, and was confirmed dead the next day.", "why_source": "https://www.afl.com.au/news/1647856/hawthorn-player-jarman-impey-dies-aged-31-after-boating-accident-on-the-murray-river", "category": "Death", "sentiment": "negative"}
+ "2026-12-24": {
+  "why": "Tributes from Steven Spielberg, Arnold Schwarzenegger, Viola Davis and others poured in after Clint Eastwood died on December 22 at age 96.",
+  "why_source": "https://japannews.yomiuri.co.jp/news-services/ap/20261224-365571/",
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ "2026-12-25": {
+  "why": "Clint Eastwood's children Scott and Francesca shared their first personal tributes on Christmas Day, three days after his death on December 22 at age 96.",
+  "why_source": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/25/clint-eastwoods-family-mourns-christmas-tributes/93379358007/",
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ "2026-12-26": {
+  "why": "Coverage of his children's Christmas tributes kept attention on Clint Eastwood, who died on December 22 at age 96.",
+  "why_source": "https://www.tmz.com/2026/12/26/clint-eastwood-daughter-francesca-remembers-late-dad/",
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ "2026-12-27": {
+  "why": "Fans kept revisiting Clint Eastwood's films, with Unforgiven climbing the streaming charts, after his death on December 22 at age 96.",
+  "why_source": "https://collider.com/clint-eastwood-unforgiven-streaming-success-prime-video-december-2026/",
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ "2026-12-28": {
+  "why": "Hawthorn AFL defender Jarman Impey, 31, went missing after a boat capsized on the Murray River on December 28, and was confirmed dead the next day.",
+  "why_source": "https://www.afl.com.au/news/1647856/hawthorn-player-jarman-impey-dies-aged-31-after-boating-accident-on-the-murray-river",
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ "2026-12-29": {
+  "why": "Hawthorn AFL defender Jarman Impey, 31, went missing after a boat capsized on the Murray River on December 28, and was confirmed dead the next day.",
+  "why_source": "https://www.afl.com.au/news/1647856/hawthorn-player-jarman-impey-dies-aged-31-after-boating-accident-on-the-murray-river",
+  "category": "Death",
+  "sentiment": "negative"
+ }
 }
