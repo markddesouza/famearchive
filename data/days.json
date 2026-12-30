@@ -395609,7 +395609,8 @@
     "description": "Australian rules footballer (1995–2026)",
     "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jarman_Impey_2018.3.jpg/330px-Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 118
    },
    {
     "title": "Clint_Eastwood",
@@ -395621,7 +395622,8 @@
     "description": "American actor and filmmaker (1930–2026)",
     "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is considered an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, a",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 118
    },
    {
     "title": "Fidel_Castro",
@@ -395633,8 +395635,7 @@
     "description": "Leader of Cuba from 1959 to 2008",
     "extract": "Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2008. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and b",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "gdelt_mentions": 818
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "title": "Raúl_Castro",
@@ -395646,8 +395647,7 @@
     "description": "First Secretary of the Communist Party of Cuba from 2011 to 2021",
     "extract": "Raúl Modesto Castro Ruz is a Cuban politician, general, and revolutionary who served as the leader of Cuba from 2008 to 2021. He served as the first secretary of the Communist Party of Cuba, the most senior position in the one-party communist state, from 2011 to 2021, and President of Cuba between 2008 and 2018, succeeding his brother Fidel Castro. He is still considered the de facto leader of the",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg/330px-Raul-castro-2015_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "gdelt_mentions": 297
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "title": "Eve_Brenner",
@@ -395659,12 +395659,12 @@
     "description": "American actress (1925–2026)",
     "extract": "Eve Brenner was an American actress. She appeared in various films and television shows such as Baskets, The Sarah Silverman Program, Dragnet, Touched by an Angel, The X-Files, The Twilight Zone and The Bold and the Beautiful.",
     "photo": "",
-    "photo_original": "",
-    "gdelt_mentions": 51
+    "photo_original": ""
    }
   ],
   "sources": [
-   "wikipedia-pageviews"
+   "wikipedia-pageviews",
+   "gdelt"
   ],
   "seed": false,
   "category": "Death",
