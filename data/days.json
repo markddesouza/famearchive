@@ -395585,5 +395585,87 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2026-12-29",
+  "winner": "Jarman Impey",
+  "title": "Jarman_Impey",
+  "views": 156184,
+  "baseline": 20,
+  "spike": 7809.2,
+  "why": "Jarman Impey died on December 28.",
+  "why_source": "https://www.msn.com/en-au/news/other/jarman-impey-was-a-hometown-hero-after-his-death-it-may-never-be-whole/ar-AA2kAs1t",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Australian rules footballer (1995–2026)",
+  "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
+  "top5": [
+   {
+    "title": "Jarman_Impey",
+    "name": "Jarman Impey",
+    "views": 156184,
+    "baseline": 20,
+    "spike": 7809.2,
+    "extra_views": 156164,
+    "description": "Australian rules footballer (1995–2026)",
+    "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jarman_Impey_2018.3.jpg/330px-Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 164781,
+    "baseline": 15742,
+    "spike": 10.5,
+    "extra_views": 149039,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is considered an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, a",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Fidel_Castro",
+    "name": "Fidel Castro",
+    "views": 147983,
+    "baseline": 5202,
+    "spike": 28.4,
+    "extra_views": 142781,
+    "description": "Leader of Cuba from 1959 to 2008",
+    "extract": "Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2008. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and b",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 818
+   },
+   {
+    "title": "Raúl_Castro",
+    "name": "Raúl Castro",
+    "views": 103489,
+    "baseline": 2382,
+    "spike": 43.4,
+    "extra_views": 101107,
+    "description": "First Secretary of the Communist Party of Cuba from 2011 to 2021",
+    "extract": "Raúl Modesto Castro Ruz is a Cuban politician, general, and revolutionary who served as the leader of Cuba from 2008 to 2021. He served as the first secretary of the Communist Party of Cuba, the most senior position in the one-party communist state, from 2011 to 2021, and President of Cuba between 2008 and 2018, succeeding his brother Fidel Castro. He is still considered the de facto leader of the",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg/330px-Raul-castro-2015_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Raul-castro-2015_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Eve_Brenner",
+    "name": "Eve Brenner",
+    "views": 94081,
+    "baseline": 52,
+    "spike": 1826.8,
+    "extra_views": 94029,
+    "description": "American actress (1925–2026)",
+    "extract": "Eve Brenner was an American actress. She appeared in various films and television shows such as Baskets, The Sarah Silverman Program, Dragnet, Touched by an Angel, The X-Files, The Twilight Zone and The Bold and the Beautiful.",
+    "photo": "",
+    "photo_original": ""
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]
