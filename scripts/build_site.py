@@ -396,8 +396,8 @@ COUNTDOWN_JS = r"""
   function fmt(d){return d.getUTCFullYear()+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+String(d.getUTCDate()).padStart(2,'0');}
   function label(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});}
   function ymd(d){return d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,'0')+String(d.getUTCDate()).padStart(2,'0');}
-  function show(name,views,extra){
-    out.innerHTML='On track for '+label(target)+': <b></b>, '
+  function show(name,views,extra,day){
+    out.innerHTML='On track for '+label(day||target)+': <b></b>, '
       +(extra===null?views.toLocaleString()+' views':extra.toLocaleString()+' additional views');
     out.querySelector('b').textContent=name;}
   function baseline(a){
@@ -439,7 +439,7 @@ COUNTDOWN_JS = r"""
          .then(function(rs){rs=rs.filter(Boolean).sort(function(x,y){return y.extra-x.extra;});
            if(!rs.length)throw 0;
            var a=rs[0].a;
-           show(a.article.replace(/_/g,' ').replace(/ \(.*\)$/,''),a.views,rs[0].extra);})
+           show(a.article.replace(/_/g,' ').replace(/ \(.*\)$/,''),a.views,rs[0].extra,d);})
          .catch(function(){out.textContent='On-track check unavailable right now.';});
        });
      }).catch(function(){out.textContent='On-track check unavailable right now.';});
