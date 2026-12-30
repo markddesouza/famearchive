@@ -375,6 +375,10 @@ COUNTDOWN_JS = r"""
   var off=laOffset(n),la=new Date(n.getTime()+off);
   var dropLA=Date.UTC(la.getUTCFullYear(),la.getUTCMonth(),la.getUTCDate(),1,0,0);
   if(dropLA<=la.getTime())dropLA+=86400000;
+  var front=window.__frontDate;
+  if(front){var verdict=new Date(dropLA-86400000);
+   var v=verdict.getUTCFullYear()+'-'+String(verdict.getUTCMonth()+1).padStart(2,'0')+'-'+String(verdict.getUTCDate()).padStart(2,'0');
+   if(front>=v)dropLA+=86400000;}
   return new Date(dropLA-off);}
  function tick(){var ms=nextDrop()-new Date(); if(ms<0)ms=0;
   var s=Math.floor(ms/1000),h=String(Math.floor(s/3600)).padStart(2,'0'),
@@ -396,18 +400,16 @@ COUNTDOWN_JS = r"""
     out.innerHTML='On track for '+label(target)+': <b></b>, '
       +(extra===null?views.toLocaleString()+' views':extra.toLocaleString()+' additional views');
     out.querySelector('b').textContent=name;}
-  function withBaseline(a,name){
+  function baseline(a){
     var end=new Date(target);end.setUTCDate(end.getUTCDate()-1);
     var start=new Date(end);start.setUTCDate(start.getUTCDate()-29);
-    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/'
+    return fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/'
       +encodeURIComponent(a.article)+'/daily/'+ymd(start)+'/'+ymd(end)+'?origin=*')
     .then(function(r){if(!r.ok)throw 0;return r.json();})
     .then(function(j){
       var vs=j.items.map(function(i){return i.views;}).sort(function(x,y){return x-y;});
       if(!vs.length)throw 0;
-      var med=vs.length%2?vs[(vs.length-1)/2]:(vs[vs.length/2-1]+vs[vs.length/2])/2;
-      show(name,a.views,Math.max(0,Math.round(a.views-med)));})
-    .catch(function(){show(name,a.views,null);});}
+      return vs.length%2?vs[(vs.length-1)/2]:(vs[vs.length/2-1]+vs[vs.length/2])/2;});}
   function attempt(d,tries){
    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/'+fmt(d)+'?origin=*')
    .then(function(r){if(!r.ok)throw 0;return r.json();})
@@ -430,10 +432,15 @@ COUNTDOWN_JS = r"""
            ((j3.entities[qid].claims||{}).P31||[]).forEach(function(c){
              var v=c.mainsnak&&c.mainsnak.datavalue&&c.mainsnak.datavalue.value;
              if(v&&v.id==='Q5')humans[qid]=1;});});
-         var a=null;
-         for(var i=0;i<arts.length;i++){if(humans[idBy[arts[i].article]]){a=arts[i];break;}}
-         if(!a)throw 0;
-         withBaseline(a,a.article.replace(/_/g,' ').replace(/ \(.*\)$/,''));
+         var cands=arts.filter(function(a){return humans[idBy[a.article]];}).slice(0,10);
+         if(!cands.length)throw 0;
+         Promise.all(cands.map(function(a){return baseline(a).then(function(med){
+           return {a:a,extra:Math.max(0,Math.round(a.views-med))};}).catch(function(){return null;});}))
+         .then(function(rs){rs=rs.filter(Boolean).sort(function(x,y){return y.extra-x.extra;});
+           if(!rs.length)throw 0;
+           var a=rs[0].a;
+           show(a.article.replace(/_/g,' ').replace(/ \(.*\)$/,''),a.views,rs[0].extra);})
+         .catch(function(){out.textContent='On-track check unavailable right now.';});
        });
      }).catch(function(){out.textContent='On-track check unavailable right now.';});
    }).catch(function(){
@@ -448,10 +455,10 @@ COUNTDOWN_JS = r"""
 """
 
 
-def countdown_html():
+def countdown_html(front_date):
     return ('<div class="countdown"><button id="ontrack-btn" title="Who is on track?">'
             'Next verdict in <b id="cd">--:--:--</b></button>'
-            '<div id="ontrack"></div></div>' + COUNTDOWN_JS)
+            '<div id="ontrack"></div></div><script>window.__frontDate="'+front_date+'";</script>' + COUNTDOWN_JS)
 
 
 CLEAR_FILTER_JS = ("<script>try{sessionStorage.removeItem("
@@ -570,7 +577,7 @@ def day_body(day, days, depth, hero=True):
 {multiplier(day)}
 <div class="chip-row">{chip(day)}</div>
 {why}
-{countdown_html() if depth==0 else ""}
+{countdown_html(day['date']) if depth==0 else ""}
 <div class="share"><button data-share={json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')} onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.share);this.textContent='Copied'">Share</button></div>
 </div>
 {past_html}

@@ -197,8 +197,11 @@ def cf_ai_sentence(name, d, headlines):
         return ""
     prompt = (
         f"On {d.isoformat()}, {name} was the most looked-up person. "
-        "Using ONLY these headlines, write ONE plain sentence stating the "
-        "fact that caused it and the day it happened. State the fact "
+        "Using ONLY these headlines, write one or two plain sentences stating the "
+        "fact that caused it and the day it happened. Be specific: who they "
+        "are (role, team, age if given), what happened, how and where, and "
+        "any immediate aftermath; never a bare short sentence when the "
+        "headlines give more detail. State the fact "
         "directly: never mention Wikipedia, views, spikes, searches, or "
         "people looking them up. No preamble, no speculation beyond the "
         "headlines. Style examples: 'Hawthorn AFL defender Jarman Impey, "
@@ -213,7 +216,7 @@ def cf_ai_sentence(name, d, headlines):
             req = urllib.request.Request(
                 f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}",
                 data=json.dumps({"messages": [{"role": "user", "content": prompt}],
-                                 "max_tokens": 120}).encode(),
+                                 "max_tokens": 200}).encode(),
                 headers={"Authorization": f"Bearer {token}",
                          "Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=60) as r:
