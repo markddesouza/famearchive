@@ -385,80 +385,14 @@ COUNTDOWN_JS = r"""
   m=String(Math.floor(s%3600/60)).padStart(2,'0'),x=String(s%60).padStart(2,'0');
   el.textContent=h+':'+m+':'+x;}
  tick(); setInterval(tick,1000);
- var btn=document.getElementById('ontrack-btn'),out=document.getElementById('ontrack'),loaded=false;
- if(!btn)return;
- btn.addEventListener('click',function(){
-  if(loaded){out.style.display=out.style.display==='none'?'block':'none';return;}
-  loaded=true; out.textContent='Checking who is on track…';
-  var drop=nextDrop(),target=new Date(drop.getTime()-86400000);
-  var skip=/^(Main_Page|Special:|Wikipedia:|Portal:|File:|Category:|Help:|Template:|Talk:|User:)/;
-  var suffix=/(_filmography|_discography|_videography|_bibliography)$/;
-  function fmt(d){return d.getUTCFullYear()+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+String(d.getUTCDate()).padStart(2,'0');}
-  function label(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});}
-  function ymd(d){return d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,'0')+String(d.getUTCDate()).padStart(2,'0');}
-  function show(name,views,extra,day){
-    out.innerHTML='On track for '+label(day||target)+': <b></b>, '
-      +(extra===null?views.toLocaleString()+' views':extra.toLocaleString()+' additional views');
-    out.querySelector('b').textContent=name;}
-  function baseline(a){
-    var end=new Date(target);end.setUTCDate(end.getUTCDate()-1);
-    var start=new Date(end);start.setUTCDate(start.getUTCDate()-29);
-    return fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/'
-      +encodeURIComponent(a.article)+'/daily/'+ymd(start)+'/'+ymd(end)+'?origin=*')
-    .then(function(r){if(!r.ok)throw 0;return r.json();})
-    .then(function(j){
-      var vs=j.items.map(function(i){return i.views;}).sort(function(x,y){return x-y;});
-      if(!vs.length)throw 0;
-      return vs.length%2?vs[(vs.length-1)/2]:(vs[vs.length/2-1]+vs[vs.length/2])/2;});}
-  function attempt(d,tries){
-   fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/'+fmt(d)+'?origin=*')
-   .then(function(r){if(!r.ok)throw 0;return r.json();})
-   .then(function(j){
-     var arts=j.items[0].articles.filter(function(a){return !skip.test(a.article)&&!suffix.test(a.article)&&a.article.indexOf(':')<0;}).slice(0,40);
-     if(!arts.length)throw 0;
-     var titles=arts.map(function(a){return a.article;}).join('|');
-     fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageprops&ppprop=wikibase_item&redirects=1&titles='+encodeURIComponent(titles))
-     .then(function(r){return r.json();})
-     .then(function(j2){
-       var idBy={},pages=(j2.query&&j2.query.pages)||{};
-       Object.keys(pages).forEach(function(k){var pg=pages[k];if(pg.pageprops&&pg.pageprops.wikibase_item)idBy[pg.title.replace(/ /g,'_')]=pg.pageprops.wikibase_item;});
-       var ids=Object.keys(idBy).map(function(t){return idBy[t];});
-       if(!ids.length)throw 0;
-       return fetch('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims&ids='+encodeURIComponent(ids.join('|')))
-       .then(function(r){return r.json();})
-       .then(function(j3){
-         var humans={};
-         Object.keys(j3.entities||{}).forEach(function(qid){
-           ((j3.entities[qid].claims||{}).P31||[]).forEach(function(c){
-             var v=c.mainsnak&&c.mainsnak.datavalue&&c.mainsnak.datavalue.value;
-             if(v&&v.id==='Q5')humans[qid]=1;});});
-         var cands=arts.filter(function(a){return humans[idBy[a.article]];}).slice(0,10);
-         if(!cands.length)throw 0;
-         Promise.all(cands.map(function(a){return baseline(a).then(function(med){
-           return {a:a,extra:Math.max(0,Math.round(a.views-med))};}).catch(function(){return null;});}))
-         .then(function(rs){rs=rs.filter(Boolean).sort(function(x,y){return y.extra-x.extra;});
-           if(!rs.length)throw 0;
-           var a=rs[0].a;
-           show(a.article.replace(/_/g,' ').replace(/ \(.*\)$/,''),a.views,rs[0].extra,d);})
-         .catch(function(){out.textContent='On-track check unavailable right now.';});
-       });
-     }).catch(function(){out.textContent='On-track check unavailable right now.';});
-   }).catch(function(){
-     if(tries>0){var prev=new Date(d);prev.setUTCDate(prev.getUTCDate()-1);attempt(prev,tries-1);}
-     else out.textContent='On-track check unavailable right now.';
-   });
-  }
-  attempt(target,3);
- });
 })();
 </script>
 """
 
 
 def countdown_html(front_date):
-    return ('<div class="countdown"><button id="ontrack-btn" title="Who is on track?">'
-            'Next verdict in <b id="cd">--:--:--</b></button>'
-            '<div id="ontrack"></div></div><script>window.__frontDate="'+front_date+'";</script>' + COUNTDOWN_JS)
+    return ('<div class="countdown">Next verdict in <b id="cd">--:--:--</b></div>'
+            '<script>window.__frontDate="'+front_date+'";</script>' + COUNTDOWN_JS)
 
 
 CLEAR_FILTER_JS = ("<script>try{sessionStorage.removeItem("
