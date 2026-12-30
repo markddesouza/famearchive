@@ -395593,8 +395593,8 @@
   "views": 156184,
   "baseline": 20,
   "spike": 7809.2,
-  "why": "Jarman Impey died on December 28.",
-  "why_source": "https://www.msn.com/en-au/news/other/jarman-impey-was-a-hometown-hero-after-his-death-it-may-never-be-whole/ar-AA2kAs1t",
+  "why": "Hawthorn AFL defender Jarman Impey, 31, went missing after a boat capsized on the Murray River on December 28, and was confirmed dead the next day.",
+  "why_source": "https://www.afl.com.au/news/1647856/hawthorn-player-jarman-impey-dies-aged-31-after-boating-accident-on-the-murray-river",
   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "Australian rules footballer (1995–2026)",
   "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
@@ -395633,8 +395633,7 @@
     "description": "Leader of Cuba from 1959 to 2008",
     "extract": "Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2008. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and b",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fidel_Castro_Montreal_1959_1.jpg/330px-Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "gdelt_mentions": 818
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fidel_Castro_Montreal_1959_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "title": "Raúl_Castro",
