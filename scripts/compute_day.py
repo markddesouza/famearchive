@@ -189,7 +189,7 @@ def fetch_headlines(name, d):
     return []
 
 
-def cf_ai_sentence(name, d, headlines):
+def cf_ai_sentence(name, d, headlines, context=''):
     """One sentence from headlines via Cloudflare Workers AI (free plan).
     Returns '' on any failure; never a paid fallback."""
     acct, token = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_AI_TOKEN")
@@ -209,6 +209,8 @@ def cf_ai_sentence(name, d, headlines):
         "December 28, and was confirmed dead the next day.' / 'Tributes "
         "poured in after Clint Eastwood died on December 22 at age 96.' "
         "If the headlines do not explain it, reply exactly UNKNOWN.\n\n"
+        + ("\nBackground: " + context[:600] if context else "")
+        + "\n\nHeadlines:\n"
         + "\n".join(f"- {h['title']} ({h['pub']})" for h in headlines))
     for model in ("@cf/meta/llama-3.3-70b-instruct-fp8-fast",
                   "@cf/meta/llama-3.1-8b-instruct"):
@@ -233,7 +235,7 @@ def find_why(record, d):
     model sentence from headlines -> cleaned headline -> death rule."""
     headlines = fetch_headlines(record["winner"], d)
     if headlines:
-        sentence = cf_ai_sentence(record["winner"], d, headlines)
+        sentence = cf_ai_sentence(record["winner"], d, headlines, record.get('description','') + '. ' + record.get('extract',''))
         if sentence:
             return sentence, headlines[0]["link"]
         title = re.sub(r"\s+-\s+[^-]+$", "", headlines[0]["title"]).strip()
