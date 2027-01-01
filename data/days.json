@@ -395750,5 +395750,86 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2026-12-31",
+  "winner": "Mary Bell",
+  "title": "Mary_Bell",
+  "views": 98033,
+  "baseline": 1178,
+  "spike": 83.2,
+  "why": "Mary Bell, Britain's youngest female killer, died at 69 on December 31, 2026.",
+  "why_source": "https://www.yahoo.com/news/world/articles/child-killer-mary-bell-dies-232357738.html",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Britain's youngest female killer (1957–2026)",
+  "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
+  "top5": [
+   {
+    "title": "Mary_Bell",
+    "name": "Mary Bell",
+    "views": 98033,
+    "baseline": 1178,
+    "spike": 83.2,
+    "extra_views": 96855,
+    "description": "Britain's youngest female killer (1957–2026)",
+    "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
+    "photo": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Peter_Walker_(actor)",
+    "name": "Peter Walker",
+    "views": 88159,
+    "baseline": 20,
+    "spike": 4407.9,
+    "extra_views": 88139,
+    "description": "American film, stage and television actor (1927–2026)",
+    "extract": "Peter Thomas Walker was an American film, stage and television actor. He appeared in over 30 films and television programs, and was best known for playing district attorney Leonardo Durgin in the American soap opera television series Somerset.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Peter_Walker_in_Man_with_a_Camera_%28Another_Barrier%29.jpg/330px-Peter_Walker_in_Man_with_a_Camera_%28Another_Barrier%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Peter_Walker_in_Man_with_a_Camera_%28Another_Barrier%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Linford_Christie",
+    "name": "Linford Christie",
+    "views": 84460,
+    "baseline": 246,
+    "spike": 343.3,
+    "extra_views": 84214,
+    "description": "Jamaican-born British sprinter (born 1960)",
+    "extract": "Linford Christie is a Jamaican-born British former sprinter and athletics coach. He is the only British man to have won gold medals in the 100 metres at all four major competitions open to British athletes: the Olympic Games, the World Championships, the European Championships and the Commonwealth Games. He was the first European athlete to break the 10-second barrier in the 100 m and held the Bri",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Linford_Christie_presenting_awards.jpg/330px-Linford_Christie_presenting_awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Linford_Christie_presenting_awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 87156,
+    "baseline": 15742,
+    "spike": 5.5,
+    "extra_views": 71414,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. He was known as one of Hollywood's most recognizable film stars through his distinct tough but quiet leading man roles in Westerns and crime dramas before establishing himself as an acclaimed film director. Eastwood is considered an enduring cultural icon of masculinity. His accolades include four Academy Awards, five Golden Globe Awards, a",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Devon_Dampier",
+    "name": "Devon Dampier",
+    "views": 61695,
+    "baseline": 1457,
+    "spike": 42.3,
+    "extra_views": 60238,
+    "description": "American football player (born 2004)",
+    "extract": "Devon Dampier is an American college football quarterback for the Utah Utes. He previously played for the New Mexico Lobos.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Devon_Dampier%2C_New_Mexico_Lobos_quarterback.jpg/330px-Devon_Dampier%2C_New_Mexico_Lobos_quarterback.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Devon_Dampier%2C_New_Mexico_Lobos_quarterback.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]
