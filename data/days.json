@@ -395831,5 +395831,86 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2027-01-01",
+  "winner": "Mary Bell",
+  "title": "Mary_Bell",
+  "views": 239758,
+  "baseline": 1178,
+  "spike": 203.4,
+  "why": "Mary Bell, Britain's youngest female killer, died aged 69 on December 31, 2026.",
+  "why_source": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "English murderer (1957–2026)",
+  "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
+  "top5": [
+   {
+    "title": "Mary_Bell",
+    "name": "Mary Bell",
+    "views": 239758,
+    "baseline": 1178,
+    "spike": 203.4,
+    "extra_views": 238580,
+    "description": "English murderer (1957–2026)",
+    "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
+    "photo": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Steve_Perry",
+    "name": "Steve Perry",
+    "views": 140570,
+    "baseline": 2976,
+    "spike": 47.2,
+    "extra_views": 137594,
+    "description": "American singer and songwriter (born 1949)",
+    "extract": "Stephen Ray Perry is an American singer and songwriter. He was the lead singer and frontman of the rock band Journey during their most successful years from 1977 to 1987, and again from 1995 to 1998. He wrote or co-wrote several Journey hit songs, including \"Any Way You Want It\", \"Don't Stop Believin'\", \"Open Arms\", \"Who's Crying Now\", \"Faithfully\" and \"Separate Ways \". Perry had a solo career fro",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg/330px-Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Andy_Cohen",
+    "name": "Andy Cohen",
+    "views": 139180,
+    "baseline": 2127,
+    "spike": 65.4,
+    "extra_views": 137053,
+    "description": "American radio and television talk show host (born 1968)",
+    "extract": "Andrew Joseph Cohen is an American radio and television talk show host, producer, and writer. He is the host and executive producer of The Real Housewives franchise and Bravo's late night talk show, Watch What Happens Live! He also hosts a two-hour show with co-host John Hill twice a week on SiriusXM.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/AndyCohen-byPhilipRomano2.jpg/330px-AndyCohen-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/AndyCohen-byPhilipRomano2.jpg/3840px-AndyCohen-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bear_Bachmeier",
+    "name": "Bear Bachmeier",
+    "views": 128113,
+    "baseline": 762,
+    "spike": 168.1,
+    "extra_views": 127351,
+    "description": "American football player (born 2006)",
+    "extract": "Michael \"Bear\" Bachmeier is an American college football quarterback for the BYU Cougars.",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Arnel_Pineda",
+    "name": "Arnel Pineda",
+    "views": 127587,
+    "baseline": 1020,
+    "spike": 125.0,
+    "extra_views": 126567,
+    "description": "Filipino singer",
+    "extract": "Arnel Campaner Pineda is a Filipino singer and songwriter. He came to prominence in the Philippines during the 1980s and internationally in 2007 as the lead singer of the American rock band Journey.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Arnel_Pineda_by_Phey_Palma.jpg/330px-Arnel_Pineda_by_Phey_Palma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Arnel_Pineda_by_Phey_Palma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]
